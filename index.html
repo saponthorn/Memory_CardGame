@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="winPopUp" aria-live="assertive" hidden>
+        <h1>YOU WIN</h1>
+        <h2 hidden id="newRecord">NEW RECORD</h2>
+        <h2 id="endGameScore">SCORE : MOVE</h2>
+        <h3 id="endGameBestScore">BEST SCORE : MOVE</h3>
+        <button onclick="loadNewGame()">NEW GAME</button>
+    </div>
+    <h1 class="title">Memory Cardgame</h1>
+    <h1 id="bestScoreText">Best : none</h1>
+    <div>
+        <h1 id="move">Move : 0</h1>
+        <ul id="list-of-card">
+        </ul>
+    </div>
+    <script src="index.js">
+    </script>
+</body>
+
+</html>
