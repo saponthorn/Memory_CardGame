@@ -36,6 +36,9 @@ const hasWin = () => {
         newRecord.hidden = false
         bestScore = move
     }
+    else {
+        newRecord.hidden = true
+    }
     endGameScore.textContent = `SCORE : ${move} MOVE`
     endGameBestScore.textContent = `BEST SCORE : ${bestScore} MOVE`
     winPopUp.hidden = false
